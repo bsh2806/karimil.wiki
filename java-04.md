@@ -100,3 +100,84 @@ private void actionB() {
     System.out.println(e.getMessage());  // 실행문A에서 오류가 발생 시 오류 발생 원인을 메시지로 띄움.  
   }   
 }   
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+ArrayList
+배열과 비슷하지만 인덱스가 존재, 데이터 중복 허용, 사이즈 조절 가능
+
+add : 데이터 추가
+get(1) : 1번 값 불러오기
+set(1, "adsf") : 1번 값을 "adsf"로 내용 변경
+size : 리스트(데이터) 개수
+remove(1) : 1번 값 제거
+clear : 데이터 모두 삭제
+toString : 리스트 모두 보기
+add(2, "STR2") : 2번 자리에 "STR2" 데이터가 들어감 (원래 2번 값은 3번으로 밀려남)
+
++
+LinkedList : ArrayList와 거의 비슷. 아주 살짝 빠름 (거의 비슷한 속도)
+Vector : ArrayList와 거의 비슷. 멀티스레드 환경에서 안전. 속도는 조금 느림
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Map 계열 컬렉션 클래스
+HashMap<Integer, String> hashMap = new HashMap<Integer, String>();   
+put(0, "str0");   // 키가 '0'인 "str0" 데이터 추가    
+get(2);   // 키가 '2'인 데이터 값 불러오기     
+remove(2);   // 키가 '2'인 데이터 삭제    
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Set 계열 컬렉션 클래스
+데이터의 순서 X, 중복 데이터 X
+
+HashSet<Student> hashSet = new HashSet<Student>();   
+hashSet.add(new Student("홍길동", 3));   
+hashSet.add(new Student("이순신", 6));   
+System.out.println(hashSet.toSting());   
+
+Student student = new Student("이순신", 6);   
+hash.remove(student);    
+System.out.println(hashSet.toString());   
+
+// 위 코드만 실행하면 이순신 데이터는 삭제되지 않음 (주소값을 저장하기 때문)
+
+public Class Student {   
+  private String name;   
+  private int grade;   
+
+  public Student(String name, int grade) {
+    this.name = name;   
+    this.grade = grade;   
+  }   
+
+  @Override
+  public String toString() {
+    return name + " : " + grade;   
+  }   
+
+  @Override
+  public boolean equals(Object obj) {   
+    String compareValue = obj.toString();   
+    String thisValue = toString();   
+    return thisValue.equals(compareValue);   //  입력 받은 값과 저장되어있는 값이 일치하는지 반환 (true or false)    
+  }   
+
+  @Override
+  public int hashCode() {
+    return toString().hashCode();   //  (정수)주소값 반환   
+  }   
+}   
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Iterator (반복자)
+데이터를 반복적으로 검색하는데 아주 유용한 인터페이스이다.
+
+모든 자료구조형은 iterator() 메소드를 지원하고 있다.
+
+Iterator<String> iterator = arrayList.iterator();   
+while (iterator.hasNext()) {    // hasNext() : 다음 값이 있나? (boolean)
+  System.out.println(iterator.next());    
+}   
