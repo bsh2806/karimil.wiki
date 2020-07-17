@@ -25,9 +25,9 @@ String
   replaceAll : 특정문자열 변경
 
   예시
-    String str1 = "abcd";
-    String str2 = "EFGH";
-    String str3 = " a bc d ";
+    String str1 = "abcd";   
+    String str2 = "EFGH";   
+    String str3 = " a bc d ";   
 
     str1.concat(str2);                   >> abcdEFGH
     str1.substring(3);                   >> d
@@ -44,10 +44,10 @@ String
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 날짜 (Calendar) API
-Calendar calendar = Calendar.getInstance();
-int year = calendar.get(Calendar.YEAR);
-int month = calendar.get(Calendar.MONTH);
-int day = calendar.get(Calendar.DAY_OF_MONTH);
-int hour = calendar.get(Calendar.HOUR_OF_DAY);
-int minute = calendar.get(Calendar.MINUTE);
-int second = calendar.get(Calendar.SECOND);
+Calendar calendar = Calendar.getInstance();   
+int year = calendar.get(Calendar.YEAR);   
+int month = calendar.get(Calendar.MONTH);   
+int day = calendar.get(Calendar.DAY_OF_MONTH);   
+int hour = calendar.get(Calendar.HOUR_OF_DAY);   
+int minute = calendar.get(Calendar.MINUTE);   
+int second = calendar.get(Calendar.SECOND);   
