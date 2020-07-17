@@ -29,26 +29,26 @@ String
     String str2 = "EFGH";
     String str3 = " a bc d ";
 
-    str1.concat(str2);                  >> abcdEFGH
-    str1.substring(3);                  >> d
+    str1.concat(str2);                   >> abcdEFGH
+    str1.substring(3);                   >> d
     str1.length();                       >> 4
-    str1.toUpperCase();               >> ABCD
-    str2.toLowerCase();               >> efgh
+    str1.toUpperCase();                  >> ABCD
+    str2.toLowerCase();                  >> efgh
     str1.charAt(3);                      >> d
     str1.indexOf('c');                   >> 2
     str1.equals(str2);                   >> false
-    str3.trim();                          >> a bc d
-    str1.replace('a', 'Z');               >> Zbcd
-    str1.replaceAll("abc", "ZZZZ")    >> ZZZZd
+    str3.trim();                         >> a bc d
+    str1.replace('a', 'Z');              >> Zbcd
+    str1.replaceAll("abc", "ZZZZ")       >> ZZZZd
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 날짜 (Calendar) API
 Calendar calendar = Calendar.getInstance();
 int year = calendar.get(Calendar.YEAR);
-    month                             MONTH
-    day                                 DAY_OF_MONTH
-    hour                               HOUR_OF_DAY
-    minute                            MINUTE
-    second                            SECOND
+    month                        MONTH
+    day                          DAY_OF_MONTH
+    hour                         HOUR_OF_DAY
+    minute                       MINUTE
+    second                       SECOND
 
