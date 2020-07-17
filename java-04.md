@@ -28,7 +28,7 @@ Wrapper 클래스
   int i = integer.intValue();   
 
 기초 데이터
-  int i = 10;
+  int i = 10;   
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
@@ -38,7 +38,7 @@ Timer timer = new Timer(true);    // true는 프로그램이 종료되면 Timer�
 TimerTask t1 = new ExTimerTask1();   
 TimerTask t2 = new ExTimerTask2();   
 
-timer.schedule(t1, 2000);  // 2초 후 실행
+timer.schedule(t1, 2000);  // 2초 후 실행   
 timer.schedule(t2, 10000);    // 10초 후 실행
 
 Thread.sleep(11000);    // 11초간 대기
@@ -47,19 +47,19 @@ Thread.sleep(11000);    // 11초간 대기
 
 StringTokenizer 클래스
 
-String str1 = "오늘 날씨는 춥고, 눈이 많이 오고 있습니다.";
-String str2 = "2014/12/25";
+String str1 = "오늘 날씨는 춥고, 눈이 많이 오고 있습니다.";   
+String str2 = "2014/12/25";   
 
-StringTokenizer tokenizer1 = new StringTokenizer(str1); // 띄어쓰기를 기준으로 문자열을 나눔.
-StringTokenizer tokenizer2 = new StringTokenizer(str2, "/"); // "/"를 기준으로 문자열을 나눔.
+StringTokenizer tokenizer1 = new StringTokenizer(str1); // 띄어쓰기를 기준으로 문자열을 나눔.   
+StringTokenizer tokenizer2 = new StringTokenizer(str2, "/"); // "/"를 기준으로 문자열을 나눔.   
 
-while (tokenizer1.hasMoreTokens()) {
-  System.out.println(tokenizer1.nextToken());
-}
+while (tokenizer1.hasMoreTokens()) {   
+  System.out.println(tokenizer1.nextToken());   
+}   
 
-while (tokenizer2.hasMoreTokens()) {
-  System.out.println(tokenizer2.nextToken());
-}
+while (tokenizer2.hasMoreTokens()) {   
+  System.out.println(tokenizer2.nextToken());   
+}  
 
 실행문
   오늘
