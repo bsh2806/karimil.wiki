@@ -46,9 +46,9 @@ String
 날짜 (Calendar) API
 Calendar calendar = Calendar.getInstance();
 int year = calendar.get(Calendar.YEAR);
-    month                        MONTH
-    day                          DAY_OF_MONTH
-    hour                         HOUR_OF_DAY
-    minute                       MINUTE
-    second                       SECOND
+    month                        MONTH;
+    day                          DAY_OF_MONTH;
+    hour                         HOUR_OF_DAY;
+    minute                       MINUTE;
+    second                       SECOND;
 
