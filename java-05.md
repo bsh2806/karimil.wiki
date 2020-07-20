@@ -1,7 +1,7 @@
 입출력 I/O
 InputStream / OutputStream   // 1byte 단위
 Reader / Writer                   // 2byte 단위
-
+\n
 
 InputStream 사용법
 1. InputStream (추상) 클래스를 이용해서 객체 생성 또는 다른 클래스의 메소드에서 반환되는 타입 객체를 얻는다.
