@@ -82,3 +82,59 @@ try {
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
+
+JAVA 스레드
+멀티 프로세스란 컴퓨터가 여러가지 일을 동시에 하고 있는 것을 말한다.
+스레드란 하나의 프로세스에서 다시 여러가지 일을 하는 것을 말한다. (동일한 프로그램에서 파일 전송과 채팅을 동시에 하는 것)
+
+스레드는 2가지 형태로 존재한다.
+1. 객체 하나를 n개의 스레드가 공유하는 방식.
+2. 객체 하나당 하나의 스레드가 존재하는 방식.
+
+멀티 스레드 문법
+Runnable 인터페이스 구현을 통한 Thread
+ThreadTest threadTest = new ThreadTest();   
+Thread thread = new Thread(threadTest, "A");   
+thread.start();   
+
+@Override   
+public void run() {   
+  System.out.println(Thread.currentThread().getName());   
+
+  for (int i = 0; i < 10; i++) {   
+    System.out.println("i = " + i);   
+    try {   
+      Thread.sleep(500);   
+    } catch (Exception e) {}   
+    }   
+  }   
+}   
+}   
+
+
+Thread 클래스의 상속을 통한 Thread
+
+ThreadTest threadTest = new ThreadTest();   
+threadTest.setName("B");   
+threadTest.start();   
+
+
+객체 1개, 스레드 n개
+ThreadTest threadTest = new ThreadTest();   
+Thread thread0 = new Thread(threadTest, "A");   
+Thread thread1 = new Thread(threadTest, "B");   
+thread0.start();   
+thread1.start();   
+
+객체 1개, 스레드 1개
+ThreadTest threadTest0 = new ThreadTest();   
+ThreadTest threadTest1 = new ThreadTest();   
+
+
+synchronized (객체 1개, 스레드 n개일 때 인스턴스 변수가 공유되는 문제를 해결(?)하기 위해 사용)
+먼저 수행되는 스레드의 모든작업이 끝날 때까지 다른 스레드는 기다려야하는 방식.
+
+public synchronized void run() {
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
