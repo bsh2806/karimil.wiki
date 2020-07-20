@@ -59,7 +59,26 @@ try {
 }   
 
 
+DataInputStream, DataOutputStream
+
+InputStream is = null;   
+DataInputStream dis = null;   
+OutputStream os = null;   
+DataOutputStream dos = null;   
+
+try {   
+  is = new FileInputStream("파일 경로");   
+  dis = new DataInputStream(is);   
+  String str = dis.readUTF();  
+
+  os = new FileOutputStream("파일 경로");   
+  dos = new DataOutputStream(os);   
+  dos.writeUTF(str);   
+} catch (Exception e) {   
+  // 예외처리  
+} finally {   
+  // dos, os, dis, is 닫아주기   
+}   
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-   
